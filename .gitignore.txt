@@ -1,0 +1,6 @@
+mi_historial.txt
+clave.key
+__pycache__/
+build/
+dist/
+*.spec
